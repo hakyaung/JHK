@@ -1,0 +1,5 @@
+# 로컬 실행과 편집에만 쓰는 파일은 올리지 않습니다.
+.claude
+server.js
+package.json
+README.md
