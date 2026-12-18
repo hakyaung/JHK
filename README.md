@@ -10,9 +10,11 @@
 
 ## 배포
 
-[공개 주소](https://hakyung-portfolio.vercel.app)는 Vercel이 이 저장소의 `main` 브랜치를 그대로 배포한 사이트입니다. `main`에 푸시하면 자동으로 새로 배포됩니다.
+[공개 주소](https://www.jhkpf.com/)는 Vercel이 이 저장소의 `main` 브랜치를 그대로 배포한 사이트입니다. `main`에 푸시하면 자동으로 새로 배포됩니다.
 
 `vercel.json`은 빌드가 없는 정적 사이트라고 알려 주는 설정입니다. 이 파일이 없으면 Vercel이 `app.js`를 서버 프로그램으로 잘못 실행해 500 오류가 납니다. `.vercelignore`에 적힌 파일은 공개 주소에 올라가지 않습니다.
+
+메신저에 링크를 보낼 때 나오는 제목, 설명, 이미지는 `index.html`의 `og:` 항목과 `assets/share.jpg`에서 가져옵니다. 메신저는 `content.js`를 읽지 않으므로 이름이나 소개를 바꾸면 이 항목도 함께 고치세요.
 
 ## 내용 수정
 
